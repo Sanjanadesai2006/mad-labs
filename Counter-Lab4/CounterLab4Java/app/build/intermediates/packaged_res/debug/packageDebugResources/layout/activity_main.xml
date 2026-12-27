@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center_horizontal"
+    android:background="#FFF9FF" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="COUNTER APPLICATION" android:gravity="center" android:textStyle="bold"
+        android:textColor="#191919" android:textSize="23sp" android:layout_marginTop="95dp" />
+    <TextView android:id="@+id/counter" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Counter Value" android:gravity="center"
+        android:textColor="#555555" android:textSize="23sp" android:layout_marginTop="90dp" />
+    <Button android:id="@+id/btn_start" android:layout_width="145dp" android:layout_height="58dp"
+        android:layout_marginTop="125dp" android:text="START" android:textColor="#FFFFFF"
+        android:textSize="15sp" android:background="@drawable/purple_pill" android:backgroundTint="@null" />
+    <Button android:id="@+id/btn_stop" android:layout_width="145dp" android:layout_height="58dp"
+        android:layout_marginTop="65dp" android:text="STOP" android:textColor="#FFFFFF"
+        android:textSize="15sp" android:background="@drawable/purple_pill" android:backgroundTint="@null" />
+</LinearLayout>

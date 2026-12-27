@@ -1,0 +1,28 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.calculatorlab2.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\sanjana\\android-labs\\Calculator_ Lab 2\\CalculatorLab2\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1,17",
+                        "startColumns": "4,4",
+                        "startOffsets": "16,844",
+                        "endLines": "16,25",
+                        "endColumns": "12,12",
+                        "endOffsets": "839,1284"
+                    },
+                    "to": {
+                        "startLines": "2,18",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,883",
+                        "endLines": "17,26",
+                        "endColumns": "12,12",
+                        "endOffsets": "878,1323"
+                    }
+                }
+            ]
+        }
+    ]
+}

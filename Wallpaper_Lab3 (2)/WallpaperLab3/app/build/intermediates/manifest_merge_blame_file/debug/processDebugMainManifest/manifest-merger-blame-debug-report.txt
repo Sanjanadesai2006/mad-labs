@@ -1,0 +1,45 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.wallpaperlab3"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+11-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:3:5-72
+11-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:3:22-69
+12
+13    <application
+13-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:4:5-8:19
+14        android:debuggable="true"
+15        android:extractNativeLibs="false"
+16        android:label="Changing Wallpaper"
+16-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:4:18-52
+17        android:supportsRtl="true"
+17-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:4:117-143
+18        android:testOnly="true"
+19        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+19-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:4:53-116
+20        <activity
+20-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:5:9-7:20
+21            android:name="com.example.wallpaperlab3.MainActivity"
+21-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:5:19-47
+22            android:exported="true" >
+22-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:5:48-71
+23            <intent-filter>
+23-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:6:13-154
+24                <action android:name="android.intent.action.MAIN" />
+24-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:6:28-79
+24-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:6:36-77
+25
+26                <category android:name="android.intent.category.LAUNCHER" />
+26-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:6:79-138
+26-->C:\sanjana\android-labs\Wallpaper_Lab3 (2)\WallpaperLab3\app\src\main\AndroidManifest.xml:6:89-136
+27            </intent-filter>
+28        </activity>
+29    </application>
+30
+31</manifest>

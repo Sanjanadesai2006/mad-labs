@@ -1,0 +1,11 @@
+R_DEF: Internal format may change without notice
+local
+drawable purple_button
+id login
+id password
+id signup
+id username
+layout activity_main
+layout activity_signin
+layout activity_welcome
+style LabButton

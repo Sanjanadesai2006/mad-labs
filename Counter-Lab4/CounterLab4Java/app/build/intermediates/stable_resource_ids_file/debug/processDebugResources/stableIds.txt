@@ -1,0 +1,5 @@
+com.example.counter:id/counter = 0x7f020002
+com.example.counter:id/btn_stop = 0x7f020001
+com.example.counter:layout/activity_main = 0x7f030000
+com.example.counter:id/btn_start = 0x7f020000
+com.example.counter:drawable/purple_pill = 0x7f010000

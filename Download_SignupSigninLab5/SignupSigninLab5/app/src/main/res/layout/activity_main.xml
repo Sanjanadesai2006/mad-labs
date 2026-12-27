@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#FFF9FF" android:padding="26dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Signup Activity" android:gravity="center" android:textStyle="bold"
+        android:textColor="#242127" android:textSize="26sp" android:layout_marginTop="62dp" />
+    <EditText android:id="@+id/username" android:layout_width="match_parent"
+        android:layout_height="56dp" android:layout_marginTop="82dp"
+        android:hint="Username" android:singleLine="true" android:inputType="textPersonName"
+        android:textColor="#242127" android:textColorHint="#77717A" android:textSize="16sp" />
+    <EditText android:id="@+id/password" android:layout_width="match_parent"
+        android:layout_height="56dp" android:layout_marginTop="20dp"
+        android:hint="Password" android:singleLine="true" android:inputType="textPassword"
+        android:textColor="#242127" android:textColorHint="#77717A" android:textSize="16sp" />
+    <Button android:id="@+id/signup" style="@style/LabButton"
+        android:layout_gravity="center_horizontal" android:layout_marginTop="44dp"
+        android:text="Signup" />
+</LinearLayout>

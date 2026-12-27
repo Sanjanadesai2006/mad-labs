@@ -1,0 +1,63 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:2:1-13:12
+INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:2:1-13:12
+INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:2:1-13:12
+INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:2:1-13:12
+	package
+		INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:3:5-12:19
+INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:3:5-12:19
+	android:extractNativeLibs
+		INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml
+	android:supportsRtl
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:3:112-138
+	android:label
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:3:18-47
+	android:allowBackup
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:3:139-166
+	android:theme
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:3:48-111
+activity#com.example.signupsigninlab5.Welcome
+ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:4:9-70
+	android:exported
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:4:43-67
+	android:name
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:4:19-42
+activity#com.example.signupsigninlab5.Signin
+ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:5:9-69
+	android:exported
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:5:42-66
+	android:name
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:5:19-41
+activity#com.example.signupsigninlab5.Signup
+ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:6:9-11:20
+	android:exported
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:6:42-65
+	android:name
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:6:19-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:7:13-10:29
+action#android.intent.action.MAIN
+ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:8:17-69
+	android:name
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:8:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:9:17-77
+	android:name
+		ADDED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml:9:27-74
+uses-sdk
+INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml
+INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\sanjana\android-labs\Download SignupSigninLab5\SignupSigninLab5\app\src\main\AndroidManifest.xml

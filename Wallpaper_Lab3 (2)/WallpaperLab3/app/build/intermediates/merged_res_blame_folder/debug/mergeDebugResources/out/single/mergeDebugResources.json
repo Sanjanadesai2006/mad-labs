@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.wallpaperlab3.app-debug-4:/drawable_one.jpg.flat",
+        "source": "com.example.wallpaperlab3.app-main-6:/drawable/one.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperlab3.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.wallpaperlab3.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.wallpaperlab3.app-debug-4:/drawable_three.jpg.flat",
+        "source": "com.example.wallpaperlab3.app-main-6:/drawable/three.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperlab3.app-debug-4:/drawable_five.jpg.flat",
+        "source": "com.example.wallpaperlab3.app-main-6:/drawable/five.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperlab3.app-debug-4:/drawable_four.jpg.flat",
+        "source": "com.example.wallpaperlab3.app-main-6:/drawable/four.jpg"
+    },
+    {
+        "merged": "com.example.wallpaperlab3.app-debug-4:/drawable_two.jpg.flat",
+        "source": "com.example.wallpaperlab3.app-main-6:/drawable/two.jpg"
+    }
+]

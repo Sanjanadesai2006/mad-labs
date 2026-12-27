@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="24dp" android:gravity="center_horizontal"
+    android:background="#FFFFFF">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="CHANGING WALLPAPER APPLICATION" android:textSize="23sp"
+        android:textStyle="bold" android:textColor="#202020" android:gravity="center"
+        android:layout_marginTop="35dp" />
+    <Button android:id="@+id/btn_click" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="65dp"
+        android:text="CLICK HERE TO CHANGE WALLPAPER" android:textSize="15sp" />
+    <Button android:id="@+id/btn_stop" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:layout_marginTop="12dp"
+        android:text="STOP CHANGING" android:enabled="false" />
+    <TextView android:id="@+id/status" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:gravity="center" android:textSize="15sp"
+        android:textColor="#444444" android:layout_marginTop="20dp"
+        android:text="Press the button to begin. Changes every 30 seconds." />
+</LinearLayout>

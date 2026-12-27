@@ -1,0 +1,11 @@
+R_DEF: Internal format may change without notice
+local
+drawable five
+drawable four
+drawable one
+drawable three
+drawable two
+id btn_click
+id btn_stop
+id status
+layout activity_main

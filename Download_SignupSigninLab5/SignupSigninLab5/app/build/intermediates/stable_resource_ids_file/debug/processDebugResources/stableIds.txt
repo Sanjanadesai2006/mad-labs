@@ -1,0 +1,9 @@
+com.example.signupsigninlab5:layout/activity_main = 0x7f030000
+com.example.signupsigninlab5:layout/activity_welcome = 0x7f030002
+com.example.signupsigninlab5:id/username = 0x7f020003
+com.example.signupsigninlab5:id/signup = 0x7f020002
+com.example.signupsigninlab5:layout/activity_signin = 0x7f030001
+com.example.signupsigninlab5:id/password = 0x7f020001
+com.example.signupsigninlab5:id/login = 0x7f020000
+com.example.signupsigninlab5:style/LabButton = 0x7f040000
+com.example.signupsigninlab5:drawable/purple_button = 0x7f010000

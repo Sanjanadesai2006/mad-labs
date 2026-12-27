@@ -1,0 +1,43 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.visitingcard"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="35" />
+10
+11    <application
+11-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:3:5-10:19
+12        android:allowBackup="true"
+12-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:3:18-44
+13        android:debuggable="true"
+14        android:extractNativeLibs="false"
+15        android:label="Visiting Card"
+15-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:3:45-74
+16        android:supportsRtl="true"
+16-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:3:139-165
+17        android:testOnly="true"
+18        android:theme="@android:style/Theme.Material.Light.NoActionBar" >
+18-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:3:75-138
+19        <activity
+19-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:4:9-9:20
+20            android:name="com.example.visitingcard.MainActivity"
+20-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:4:19-47
+21            android:exported="true" >
+21-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:4:48-71
+22            <intent-filter>
+22-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:5:13-8:29
+23                <action android:name="android.intent.action.MAIN" />
+23-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:6:17-69
+23-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:6:25-66
+24
+25                <category android:name="android.intent.category.LAUNCHER" />
+25-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:7:17-77
+25-->C:\sanjana\android-labs\VisitingCard_lab1\VisitingCard\app\src\main\AndroidManifest.xml:7:27-74
+26            </intent-filter>
+27        </activity>
+28    </application>
+29
+30</manifest>

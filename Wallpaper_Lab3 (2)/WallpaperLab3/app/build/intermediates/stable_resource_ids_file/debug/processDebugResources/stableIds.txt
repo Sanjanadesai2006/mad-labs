@@ -1,0 +1,9 @@
+com.example.wallpaperlab3:id/status = 0x7f020002
+com.example.wallpaperlab3:layout/activity_main = 0x7f030000
+com.example.wallpaperlab3:id/btn_click = 0x7f020000
+com.example.wallpaperlab3:drawable/two = 0x7f010004
+com.example.wallpaperlab3:id/btn_stop = 0x7f020001
+com.example.wallpaperlab3:drawable/five = 0x7f010000
+com.example.wallpaperlab3:drawable/three = 0x7f010003
+com.example.wallpaperlab3:drawable/one = 0x7f010002
+com.example.wallpaperlab3:drawable/four = 0x7f010001

@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.visitingcard.app-debug-4:/layout_activity_main.xml.flat",
+        "source": "com.example.visitingcard.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.visitingcard.app-debug-4:/drawable_microsoft_logo.xml.flat",
+        "source": "com.example.visitingcard.app-main-6:/drawable/microsoft_logo.xml"
+    }
+]

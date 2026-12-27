@@ -1,0 +1,5 @@
+int drawable purple_pill 0x7f010000
+int id btn_start 0x7f020000
+int id btn_stop 0x7f020001
+int id counter 0x7f020002
+int layout activity_main 0x7f030000
