@@ -1,2 +1,0 @@
-com.example.visitingcard:layout/activity_main = 0x7f020000
-com.example.visitingcard:drawable/microsoft_logo = 0x7f010000
